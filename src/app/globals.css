@@ -1,0 +1,93 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #fafafa;
+  --fg: #09090b;
+}
+.dark {
+  --bg: #09090b;
+  --fg: #fafafa;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: var(--bg);
+  color: var(--fg);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: #f59e0b;
+  color: #09090b;
+}
+
+/* scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #f59e0b55; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #f59e0b; }
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .card {
+    @apply rounded-2xl border border-zinc-200 bg-white
+           dark:border-white/[0.07] dark:bg-[#111114];
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-md border border-zinc-200 bg-white px-2.5 py-1 text-[11px] font-medium text-zinc-700
+           dark:border-white/10 dark:bg-white/[0.04] dark:text-zinc-300;
+  }
+  .btn-primary {
+    @apply inline-flex items-center gap-2 rounded-lg bg-brand-400 px-5 py-2.5 text-sm font-semibold text-zinc-950
+           shadow-[0_0_30px_-6px_rgba(245,158,11,.7)] transition hover:bg-brand-300 hover:shadow-[0_0_40px_-4px_rgba(245,158,11,.9)];
+  }
+  .btn-ghost {
+    @apply inline-flex items-center gap-2 rounded-lg border border-zinc-300 px-5 py-2.5 text-sm font-semibold text-zinc-900 transition
+           hover:border-brand-500 hover:text-brand-600
+           dark:border-white/15 dark:text-white dark:hover:border-brand-400 dark:hover:text-brand-400;
+  }
+  .eyebrow {
+    @apply text-[11px] font-semibold uppercase tracking-[0.25em] text-brand-500;
+  }
+  .text-gradient {
+    @apply bg-gradient-to-r from-brand-300 via-brand-400 to-orange-500 bg-clip-text text-transparent;
+  }
+}
+
+/* fade the edges of marquees */
+.mask-x {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 12%, #000 88%, transparent);
+}
+.pause-hover:hover .animate-marquee,
+.pause-hover:hover .animate-marquee-rev {
+  animation-play-state: paused;
+}
+
+.bg-grid {
+  background-image: linear-gradient(to right, rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+html:not(.dark) .bg-grid {
+  background-image: linear-gradient(to right, rgba(0,0,0,.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0,0,0,.04) 1px, transparent 1px);
+}
+
+/* GPU-accelerated, always-on animations (also when Windows "animation effects" is off) */
+.animate-marquee, .animate-marquee-rev, .animate-spin-slow, .animate-spin-slower, .animate-float {
+  will-change: transform;
+  backface-visibility: hidden;
+}
+
+/* Native dropdown list: keep option text readable in both themes */
+select option { color: #18181b; background-color: #ffffff; }
+.dark select { color-scheme: dark; }
+.dark select option { color: #f4f4f5; background-color: #16161b; }
+.dark select option:checked { background-color: #2a2a32; }
