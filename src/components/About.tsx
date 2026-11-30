@@ -9,26 +9,25 @@ import { Reveal, SectionHeading } from "./ui";
 export default function About() {
   return (
     <section id="about" className="relative scroll-mt-20 py-20">
-      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-brand-500/[0.07] blur-[90px]" />
+      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full glow-amber" />
       <div className="container-x relative">
-        <SectionHeading eyebrow="About Me" title="The Person Behind" highlight="The Code" />
+        <SectionHeading eyebrow="About Me" title="Learn It. Build It." highlight="Teach It." desc="Graduate, lab engineer, hackathon builder and co-author — the story behind the work." />
 
-        <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_1fr] lg:gap-14">
+        <div className="grid gap-10 lg:grid-cols-[1.05fr_1fr] lg:items-stretch lg:gap-14">
           <motion.figure
             initial={{ opacity: 0, x: -40, rotate: -2 }}
             whileInView={{ opacity: 1, x: 0, rotate: 0 }}
             viewport={{ once: true, amount: 0.3 }}
             transition={{ duration: 0.8, ease: [0.22, 1, 0.36, 1] }}
-            className="relative"
+            className="relative lg:h-full"
           >
-            <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-brand-300/40 via-transparent to-orange-600/30 blur-xl" />
-            <div className="group relative aspect-[3/2] overflow-hidden rounded-3xl border border-zinc-200 dark:border-white/10">
+            <div className="group relative aspect-[4/3] overflow-hidden rounded-3xl border border-zinc-200 shadow-[0_0_70px_-15px_rgba(245,158,11,.45)] dark:border-white/10 lg:aspect-auto lg:h-full lg:min-h-[520px]">
               <Image
                 src={about.photo}
                 alt={about.photoAlt}
                 fill
                 sizes="(max-width:1024px) 100vw, 50vw"
-                className="object-cover transition-transform duration-700 group-hover:scale-105"
+                className="object-cover object-[42%_center] transition-transform duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 to-transparent p-5 pt-16">
                 <p className="flex items-center gap-2 text-xs font-semibold text-white">

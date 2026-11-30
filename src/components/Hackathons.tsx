@@ -33,7 +33,7 @@ export default function Hackathons() {
                   <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                 </div>
               )}
-              <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full bg-brand-500/10 blur-2xl transition-opacity group-hover:opacity-100 md:opacity-40" />
+              <div className="pointer-events-none absolute -right-10 -top-10 h-40 w-40 rounded-full glow-amber transition-opacity group-hover:opacity-100 md:opacity-40" />
               <div className="relative mb-5 flex items-center justify-between">
                 <span className="grid h-12 w-12 place-items-center rounded-2xl bg-gradient-to-br from-brand-300 to-orange-600 text-zinc-950 shadow-[0_8px_30px_-8px_rgba(245,158,11,.8)]">
                   <Trophy className="h-5 w-5" />

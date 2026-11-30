@@ -91,3 +91,7 @@ select option { color: #18181b; background-color: #ffffff; }
 .dark select { color-scheme: dark; }
 .dark select option { color: #f4f4f5; background-color: #16161b; }
 .dark select option:checked { background-color: #2a2a32; }
+
+/* Soft glows drawn with gradients (no CSS blur filter — iOS Safari can paint large blur filters as black boxes) */
+.glow-amber { background: radial-gradient(closest-side, rgba(245, 158, 11, 0.16), transparent); }
+.glow-orange { background: radial-gradient(closest-side, rgba(234, 88, 12, 0.14), transparent); }

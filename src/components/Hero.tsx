@@ -36,8 +36,8 @@ export default function Hero() {
     <section id="home" className="relative overflow-hidden pt-28 sm:pt-32">
       {/* ambient background */}
       <div className="bg-grid pointer-events-none absolute inset-0 [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]" />
-      <div className="pointer-events-none absolute -left-40 top-40 h-[420px] w-[420px] rounded-full bg-brand-500/10 blur-[80px]" />
-      <div className="pointer-events-none absolute -right-20 top-10 h-[380px] w-[380px] rounded-full bg-orange-600/10 blur-[80px]" />
+      <div className="pointer-events-none absolute -left-40 top-40 h-[420px] w-[420px] rounded-full glow-amber" />
+      <div className="pointer-events-none absolute -right-20 top-10 h-[380px] w-[380px] rounded-full glow-orange" />
 
       <div className="container-x relative grid items-center gap-14 pb-14 lg:grid-cols-[1.15fr_.85fr]">
         <motion.div variants={container} initial="hidden" animate="show">

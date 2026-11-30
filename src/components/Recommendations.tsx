@@ -60,7 +60,7 @@ export default function Recommendations() {
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           className="card relative mx-auto mb-10 max-w-4xl overflow-hidden p-7 sm:p-10"
         >
-          <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-brand-500/10 blur-3xl" />
+          <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full glow-amber" />
           <span className="pointer-events-none absolute right-6 top-2 select-none font-serif text-[120px] leading-none text-brand-400/15">&rdquo;</span>
           <div className="relative mb-5 flex flex-wrap items-center gap-2">
             <span className="rounded-full bg-green-500/15 px-3 py-1 text-[10px] font-bold uppercase tracking-wider text-green-500">Letter of Recommendation</span>

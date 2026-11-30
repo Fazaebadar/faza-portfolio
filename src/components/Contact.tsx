@@ -103,7 +103,7 @@ export default function Contact() {
 
           <Reveal delay={0.1}>
             <form onSubmit={onSubmit} className="card relative space-y-4 overflow-hidden p-6 sm:p-8">
-              <div className="pointer-events-none absolute -right-20 -top-20 h-60 w-60 rounded-full bg-brand-500/10 blur-3xl" />
+              <div className="pointer-events-none absolute -right-20 -top-20 h-60 w-60 rounded-full glow-amber" />
               <div className="relative">
                 <h3 className="text-lg font-bold">Send a Message</h3>
                 <p className="text-xs text-zinc-500">I usually reply within 24 hours.</p>

@@ -9,7 +9,7 @@ import { Reveal, SectionHeading, SpotlightCard } from "./ui";
 export default function Research() {
   return (
     <section id="research" className="relative scroll-mt-20 py-20">
-      <div className="pointer-events-none absolute left-1/2 top-0 h-96 w-[600px] -translate-x-1/2 rounded-full bg-brand-500/[0.06] blur-[80px]" />
+      <div className="pointer-events-none absolute left-1/2 top-0 h-96 w-[600px] -translate-x-1/2 rounded-full glow-amber" />
       <div className="container-x relative">
         <SectionHeading
           eyebrow="Research"
